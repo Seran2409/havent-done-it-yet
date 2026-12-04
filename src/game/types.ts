@@ -74,6 +74,10 @@ export interface Settings {
   theme?: ThemePref;
   /** Welcome screen was shown. */
   onboarded?: boolean;
+  /** Day of the last exported backup. */
+  lastBackup?: DayKey;
+  /** The backup reminder stays hidden until this day ("Later"). */
+  backupSnoozedUntil?: DayKey;
 }
 
 /** Export/import format and the in-memory state shape. */

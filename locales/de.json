@@ -461,7 +461,9 @@
     "terms": "Nutzungsbedingungen (AGB)",
     "imprint": "Impressum",
     "support": "Hilfe und Kontakt",
-    "version": "Version {{version}}"
+    "version": "Version {{version}}",
+    "lastBackup": "Letzte Sicherung: {{when}}",
+    "noBackup": "Noch keine Sicherung exportiert."
   },
   "welcome": {
     "title": "Schön, dass du da bist.",
@@ -536,5 +538,14 @@
     "Schau auf den nächsten Schritt, nicht auf alle.",
     "Du musst nicht motiviert sein. Du musst nur anfangen.",
     "Wer heute sät, hakt morgen ab."
-  ]
+  ],
+  "notice": {
+    "updateTitle": "Neue Version verfügbar",
+    "updateText": "Lade neu, um die neueste Version zu nutzen.",
+    "reload": "Neu laden",
+    "backupTitle": "Zeit für eine Sicherung",
+    "backupText": "Deine letzte Sicherung ist über einen Monat alt.",
+    "backupFirst": "Deine Daten liegen nur auf diesem Gerät. Sichere sie als Datei.",
+    "later": "Später erinnern"
+  }
 }
