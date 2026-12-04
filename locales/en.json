@@ -461,7 +461,9 @@
     "terms": "Terms of use",
     "imprint": "Imprint",
     "support": "Help and contact",
-    "version": "Version {{version}}"
+    "version": "Version {{version}}",
+    "lastBackup": "Last backup: {{when}}",
+    "noBackup": "No backup exported yet."
   },
   "welcome": {
     "title": "Good to have you here.",
@@ -536,5 +538,14 @@
     "Look at the next step, not the whole staircase.",
     "You don't need motivation. You need a first move.",
     "Plant today, tick tomorrow."
-  ]
+  ],
+  "notice": {
+    "updateTitle": "New version available",
+    "updateText": "Reload to use the latest version.",
+    "reload": "Reload",
+    "backupTitle": "Time for a backup",
+    "backupText": "Your last backup is more than a month old.",
+    "backupFirst": "Your data lives only on this device. Save it as a file.",
+    "later": "Remind me later"
+  }
 }

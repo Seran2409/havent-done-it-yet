@@ -47,6 +47,8 @@ function normSettings(raw: unknown): Settings {
     mail: { enabled: mail.enabled !== false, time: hhmm(mail.time, '07:30') },
     push: { enabled: push.enabled === true, time: hhmm(push.time, '07:30'), evening: push.evening === true, eveningTime: hhmm(push.eveningTime, '20:00') },
     theme: raw.theme === 'light' || raw.theme === 'dark' ? raw.theme : 'system',
+    lastBackup: dayOrNull(raw.lastBackup) ?? undefined,
+    backupSnoozedUntil: dayOrNull(raw.backupSnoozedUntil) ?? undefined,
     // Imported data means the person already knows the app.
     onboarded: true,
   };
